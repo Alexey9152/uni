@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Конвертер температуры</string>
+    <string name="main_title">Лабораторная работа №8\nКонвертер температуры: Фаренгейт ↔ Цельсий</string>
+    <string name="btn_converter">Конвертер</string>
+    <string name="btn_about">О программе</string>
+    <string name="logo_description">Иконка термометра</string>
+
+    <string name="converter_title">Конвертер</string>
+    <string name="converter_input_label">Температура</string>
+    <string name="converter_input_hint">Например: 98.6 или -40</string>
+    <string name="converter_direction_label">Направление перевода:</string>
+    <string name="direction_f_to_c">Градусы Фаренгейта (°F) → Цельсий (°C)</string>
+    <string name="direction_c_to_f">Градусы Цельсия (°C) → Фаренгейт (°F)</string>
+    <string name="precision_label">Количество знаков в результате:</string>
+    <string name="show_formula">Показать формулу</string>
+    <string name="formula_f_to_c">°C = (°F − 32) × 5 / 9</string>
+    <string name="formula_c_to_f">°F = °C × 9 / 5 + 32</string>
+    <string name="btn_convert">Конвертировать</string>
+    <string name="swipe_hint">Подсказка: свайп влево или вправо меняет направление перевода</string>
+    <string name="direction_switched">Направление изменено свайпом</string>
+    <string name="history_label">История переводов:</string>
+    <string name="thermometer_description">Термометр: столбик показывает температуру в градусах Цельсия</string>
+
+    <string name="error_empty">Введите температуру</string>
+    <string name="error_not_a_number">Недопустимый ввод: введите число</string>
+    <string name="error_absolute_zero_f">Температура ниже абсолютного нуля (−459,67 °F) невозможна</string>
+    <string name="error_absolute_zero_c">Температура ниже абсолютного нуля (−273,15 °C) невозможна</string>
+
+    <string name="about_title">О программе</string>
+    <string name="about_text">Лабораторная работа №8. Мобильное приложение (Java).\n\nВариант 1 (группа 6а): конвертация температуры в обе стороны — градусы Фаренгейта (°F) и градусы Цельсия (°C).\n\nФормулы:\n°C = (°F − 32) × 5 / 9\n°F = °C × 9 / 5 + 32\n\nРеализовано:\n• несколько Activity;\n• обработка кнопок, EditText, RadioButton, CheckBox;\n• Spinner (выбор точности) и ListView (история переводов);\n• жесты: свайп влево/вправо меняет направление;\n• графика: собственный View-термометр и векторная иконка;\n• анимация: пульсация логотипа, плавное появление, движение столбика, поворот термометра, тряска при ошибке;\n• проверка недопустимого ввода.</string>
+</resources>

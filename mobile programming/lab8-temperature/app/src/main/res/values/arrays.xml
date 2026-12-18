@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="precision_items">
+        <item>0 знаков после запятой</item>
+        <item>1 знак после запятой</item>
+        <item>2 знака после запятой</item>
+        <item>3 знака после запятой</item>
+        <item>4 знака после запятой</item>
+    </string-array>
+</resources>
